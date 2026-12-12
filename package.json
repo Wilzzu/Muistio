@@ -18,7 +18,7 @@
 		"@types/uuid": "^10.0.0",
 		"base-64": "^1.0.0",
 		"clsx": "^2.1.1",
-		"firebase": "^12.8.0",
+		"firebase": "^13.5.0",
 		"framer-motion": "^11.3.2",
 		"moment": "^2.31.0",
 		"react": "^18.2.0",
